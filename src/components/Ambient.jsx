@@ -1,13 +1,43 @@
-const stars = Array.from({ length: 18 }, (_, i) => ({ i, x: (i * 53) % 100, y: (i * 37) % 90, d: (i % 5) * 0.6 }))
+const stars = Array.from({ length: 28 }, (_, i) => ({
+  id: i,
+  x: (i * 53) % 100,
+  y: (i * 37) % 100,
+  delay: `${(i % 7) * -0.8}s`,
+}))
+
+const orbs = [
+  { x: '12%', y: '18%', size: '18rem', color: 'var(--aurora-pink)', delay: '-8s' },
+  { x: '68%', y: '4%', size: '22rem', color: 'var(--aurora-lilac)', delay: '-18s' },
+  { x: '48%', y: '56%', size: '20rem', color: 'var(--aurora-blue)', delay: '-12s' },
+  { x: '86%', y: '68%', size: '16rem', color: 'var(--aurora-peach)', delay: '-22s' },
+]
+
 export default function Ambient() {
   return (
-    <div className="fixed inset-0 -z-10 pointer-events-none overflow-hidden" aria-hidden="true">
-      {[8, 30, 55, 75].map((top, i) => (
-        <div key={i} className="drift absolute rounded-full bg-lavender/60 blur-sm"
-          style={{ top: `${top}%`, width: 120 + i * 30, height: 36 + i * 8, animationDuration: `${70 + i * 25}s`, animationDelay: `-${i * 20}s` }} />
+    <div className="ambient fixed inset-0 pointer-events-none" aria-hidden="true">
+      <div className="aurora-wash" />
+      {orbs.map((orb, i) => (
+        <div
+          key={i}
+          className="bokeh-orb"
+          style={{
+            left: orb.x,
+            top: orb.y,
+            width: orb.size,
+            height: orb.size,
+            background: orb.color,
+            animationDelay: orb.delay,
+          }}
+        />
       ))}
-      {stars.map(s => (
-        <span key={s.i} className="twinkle absolute text-gold" style={{ left: `${s.x}%`, top: `${s.y}%`, animationDelay: `${s.d}s`, fontSize: 10 + (s.i % 3) * 4 }}>✦</span>
+      {stars.map(star => (
+        <span
+          key={star.id}
+          className="ambient-star"
+          style={{ left: `${star.x}%`, top: `${star.y}%`, animationDelay: star.delay }}
+        >
+          ✦
+        </span>
       ))}
     </div>
   )

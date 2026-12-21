@@ -23,7 +23,7 @@ export default function Wishes() {
       </form>
       <div className="grid sm:grid-cols-2 gap-4">
         {[...mine, ...sampleWishes].map((w, i) => (
-          <motion.div key={w.id} initial={{ opacity: 0, scale: .9 }} animate={{ opacity: 1, scale: 1 }} style={{ background: w.color, rotate: i % 2 ? 1.5 : -1.5 }} className="rounded-2xl p-4 shadow">
+          <motion.div key={w.id} initial={{ opacity: 0, scale: .9 }} animate={{ opacity: 1, scale: 1 }} style={{ background: `${w.color}aa`, rotate: i % 2 ? 1.5 : -1.5 }} className="rounded-2xl border border-white/60 backdrop-blur-md p-4 shadow">
             <p>{w.text}</p><p className="mt-2 font-script text-sm text-right">– {w.name}</p>
           </motion.div>))}
       </div>

@@ -31,7 +31,7 @@ export const milestones = captions.map((caption, i) => {
 export const facts = [
   'Favourite toy: her soft bunny', 'Funniest habit: sneaky peek-a-boo', 'First word: "Boggie Boggie"',
   'Favourite snack: banana & Chikoo', 'Best giggle trigger: random words', 'Loves: bath-time splashes',
-  'Favourite song: Lakdi ki kathi', 'Superpower: picking tiny things up with her fingers', 'Favourite colour: pink & purple', 'Best cuddle buddy: her teddy bear',
+  'Favourite song: Lakdi ki kathi', 'Superpower: picking tiny things up with her fingers',
 ]
 
 export const sampleWishes = [
