@@ -13,7 +13,7 @@ export const config = {
 }
 
 const captions = [
-  'Welcome to the world, tiny one.', 'Your first smile melted every heart.', 'Tiny fists and big yawns.',
+  'Welcome to the world, cute little princess.', 'Your first smile melted every heart.', 'Tiny fists and big yawns.',
   'You found your giggle!', 'Tummy time champion.', 'Rolling over like a pro.', 'Sitting up and looking around.',
   'Your first taste of mashed banana.', 'Crawling off on adventures.', 'Pulling up to stand.',
   'Waving hello to everyone.', 'Cruising along the furniture.', 'One whole year of magic!',
@@ -29,9 +29,9 @@ export const milestones = captions.map((caption, i) => {
 })
 
 export const facts = [
-  'Favourite toy: her soft bunny', 'Funniest habit: sneaky peek-a-boo', 'First word: "Mama"',
-  'Favourite snack: banana slices', 'Best giggle trigger: silly sneezes', 'Loves: bath-time splashes',
-  'Favourite song: the wheels on the bus', 'Superpower: melting hearts',
+  'Favourite toy: her soft bunny', 'Funniest habit: sneaky peek-a-boo', 'First word: "Boggie Boggie"',
+  'Favourite snack: banana & Chikoo', 'Best giggle trigger: random words', 'Loves: bath-time splashes',
+  'Favourite song: Lakdi ki kathi', 'Superpower: picking tiny things up with her fingers', 'Favourite colour: pink & purple', 'Best cuddle buddy: her teddy bear',
 ]
 
 export const sampleWishes = [
