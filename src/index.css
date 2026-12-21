@@ -1,0 +1,11 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { background:#FFFDF9; color:#5b4a5e; font-family:'Nunito',sans-serif; overflow-x:hidden; }
+h1,h2,h3 { font-family:'Pacifico',cursive; }
+.twinkle { animation: tw 3s ease-in-out infinite; }
+@keyframes tw { 0%,100%{opacity:.25;transform:scale(.8)} 50%{opacity:1;transform:scale(1.1)} }
+.drift { animation: dr linear infinite; }
+@keyframes dr { from{transform:translateX(-30vw)} to{transform:translateX(130vw)} }
+.card { background:#fff; border-radius:1.5rem; box-shadow:0 8px 30px rgba(212,175,55,.12); }
+.btn { border-radius:9999px; padding:.7rem 1.4rem; font-weight:800; background:#D4AF37; color:#fff; }
+.btn:focus-visible, button:focus-visible, input:focus-visible { outline:3px solid #D4AF37; outline-offset:2px; }
+@media (prefers-reduced-motion: reduce) { .twinkle,.drift { animation:none } }
